@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="128" height="128">
+  <g transform="translate(128, 128) skewX(-15) translate(-128, -128)">
+    <!-- 上方：两朵粉色的十字形圆角花（带花蕊） -->
+    <g transform="translate(100, 95)">
+      <rect x="-6" y="-22" width="12" height="44" rx="6" fill="#F472B6"/>
+      <rect x="-22" y="-6" width="44" height="12" rx="6" fill="#F472B6"/>
+      <circle cx="0" cy="0" r="5.5" fill="#FBBF24"/>
+    </g>
+
+    <g transform="translate(156, 95)">
+      <rect x="-6" y="-22" width="12" height="44" rx="6" fill="#F472B6"/>
+      <rect x="-22" y="-6" width="44" height="12" rx="6" fill="#F472B6"/>
+      <circle cx="0" cy="0" r="5.5" fill="#FBBF24"/>
+    </g>
+
+    <!-- 下方：两个代表cpp的紫色"+" -->
+    <g transform="translate(100, 161)">
+      <rect x="-6" y="-22" width="12" height="44" rx="3" fill="#8B5CF6"/>
+      <rect x="-22" y="-6" width="44" height="12" rx="3" fill="#8B5CF6"/>
+    </g>
+
+    <g transform="translate(156, 161)">
+      <rect x="-6" y="-22" width="12" height="44" rx="3" fill="#8B5CF6"/>
+      <rect x="-22" y="-6" width="44" height="12" rx="3" fill="#8B5CF6"/>
+    </g>
+  </g>
+</svg>
